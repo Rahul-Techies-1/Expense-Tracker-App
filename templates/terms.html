@@ -1,0 +1,189 @@
+{% extends "base.html" %}
+
+{% block title %}Terms and Conditions — Spendly{% endblock %}
+
+{% block head %}
+<style>
+    .legal-page {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 4rem 2rem 5rem;
+    }
+
+    .legal-eyebrow {
+        display: inline-block;
+        background: var(--accent-light);
+        color: var(--accent);
+        font-size: 0.75rem;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        padding: 0.35rem 0.85rem;
+        border-radius: 999px;
+        margin-bottom: 1.5rem;
+    }
+
+    .legal-title {
+        font-family: var(--font-display);
+        font-size: clamp(2rem, 4vw, 3rem);
+        line-height: 1.1;
+        letter-spacing: -0.02em;
+        color: var(--ink);
+        margin-bottom: 0.75rem;
+    }
+
+    .legal-updated {
+        font-size: 0.85rem;
+        color: var(--ink-muted);
+        margin-bottom: 3rem;
+    }
+
+    .legal-section {
+        background: var(--paper-card);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-md);
+        padding: 1.75rem 2rem;
+        margin-bottom: 1.25rem;
+    }
+
+    .legal-section h2 {
+        font-family: var(--font-display);
+        font-size: 1.35rem;
+        color: var(--ink);
+        margin-bottom: 0.75rem;
+    }
+
+    .legal-section p {
+        font-size: 0.95rem;
+        color: var(--ink-soft);
+        line-height: 1.75;
+        margin-bottom: 0.85rem;
+    }
+
+    .legal-section p:last-child { margin-bottom: 0; }
+
+    .legal-section ul {
+        list-style: none;
+        padding-left: 0;
+        margin: 0.5rem 0 0;
+    }
+
+    .legal-section ul li {
+        font-size: 0.95rem;
+        color: var(--ink-soft);
+        line-height: 1.75;
+        padding-left: 1.4rem;
+        position: relative;
+        margin-bottom: 0.4rem;
+    }
+
+    .legal-section ul li::before {
+        content: "—";
+        position: absolute;
+        left: 0;
+        color: var(--accent);
+        font-weight: 600;
+    }
+
+    .legal-back {
+        display: inline-block;
+        margin-top: 2.5rem;
+        color: var(--accent);
+        font-size: 0.9rem;
+        font-weight: 500;
+    }
+
+    .legal-back:hover { text-decoration: underline; }
+</style>
+{% endblock %}
+
+{% block content %}
+<article class="legal-page">
+    <span class="legal-eyebrow">Legal</span>
+    <h1 class="legal-title">Terms and Conditions</h1>
+    <p class="legal-updated">Last updated: August 19, 2026</p>
+
+    <section class="legal-section">
+        <h2>1. Acceptance of Terms</h2>
+        <p>
+            By creating an account or otherwise using Spendly ("the Service"),
+            you agree to be bound by these Terms and Conditions. If you do not
+            agree to all of these terms, please do not use the Service.
+        </p>
+        <p>
+            Spendly is a personal expense tracking application intended for
+            individual, non-commercial use. By signing up, you confirm that
+            the information you provide is accurate and that you are at least
+            13 years of age.
+        </p>
+    </section>
+
+    <section class="legal-section">
+        <h2>2. Use of the Service</h2>
+        <p>
+            Spendly allows you to record, categorize, and review your personal
+            financial transactions. You agree to use the Service only for
+            lawful purposes and in accordance with these Terms.
+        </p>
+        <ul>
+            <li>You are responsible for maintaining the security of your account and password.</li>
+            <li>You agree not to use the Service to track or manage funds that do not belong to you.</li>
+            <li>You will not attempt to reverse-engineer, disrupt, or misuse the Service.</li>
+            <li>You will not use the Service for any illegal activity or to record illicit transactions.</li>
+        </ul>
+    </section>
+
+    <section class="legal-section">
+        <h2>3. User Data</h2>
+        <p>
+            You retain full ownership of the financial data you enter into
+            Spendly. We will never sell, rent, or share your personal expense
+            data with third parties for marketing purposes.
+        </p>
+        <p>
+            We store only the data needed to operate the Service: your account
+            credentials, the expense records you create, and basic session
+            information. You may delete your account and all associated data
+            at any time from your profile settings.
+        </p>
+        <p>
+            While we take reasonable measures to protect your data, no system
+            is completely secure. You acknowledge that you provide your data
+            at your own risk.
+        </p>
+    </section>
+
+    <section class="legal-section">
+        <h2>4. Limitations of Liability</h2>
+        <p>
+            Spendly is provided on an "as is" and "as available" basis. The
+            summaries, charts, and insights generated by the Service are for
+            informational and educational purposes only and should not be
+            considered financial advice.
+        </p>
+        <p>
+            To the maximum extent permitted by law, Spendly and its creators
+            shall not be liable for any indirect, incidental, or consequential
+            damages arising from your use of the Service, including but not
+            limited to lost profits, lost data, or financial decisions made on
+            the basis of information shown in the app.
+        </p>
+    </section>
+
+    <section class="legal-section">
+        <h2>5. Changes to These Terms</h2>
+        <p>
+            We may update these Terms and Conditions from time to time. When
+            we do, we will revise the "Last updated" date at the top of this
+            page. Continued use of the Service after changes are posted
+            constitutes your acceptance of the revised Terms.
+        </p>
+        <p>
+            If you do not agree with any change, you may stop using the
+            Service or delete your account.
+        </p>
+    </section>
+
+    <a href="{{ url_for('landing') }}" class="legal-back">← Back to home</a>
+</article>
+{% endblock %}
